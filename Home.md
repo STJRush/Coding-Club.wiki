@@ -8,3 +8,5 @@
 
 
 ***
+
+![](https://github.com/STJRush/Coding-Club/raw/master/pictures/pic.png)
